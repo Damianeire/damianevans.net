@@ -1,8 +1,7 @@
 import { defineConfig } from 'astro/config';
 
-// While the site is only on damianeire.github.io/damianevans.net it lives under a
-// sub-path; the deploy workflow sets SITE_BASE for that. Once damianevans.net
-// points at GitHub Pages, SITE_BASE is removed and the site lives at the root.
+// The site builds for the root of damianevans.net, and the deploy workflow does not
+// set SITE_BASE. Set it only to build for a sub-path, e.g. SITE_BASE=/damianevans.net/.
 const base = process.env.SITE_BASE || '/';
 
 // Root-relative links written in Markdown ("/media/x.jpg", "/music/"), including
